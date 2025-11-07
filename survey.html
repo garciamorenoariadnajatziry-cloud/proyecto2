@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Encuesta de Enamorados — Amor & Encanto</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header small">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<img src="assets/logo-placeholder.svg" alt="Logo" class="logo">
+<div>
+<h1>Amor & Encanto</h1>
+<p class="slogan">Encuesta para personalizar tu boda</p>
+</div>
+</a>
+<nav class="main-nav">
+<a href="index.html">Inicio</a>
+<a href="about.html">Sobre</a>
+<a href="boutique.html">Boutique</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container content">
+<h2>Encuesta de Enamorados</h2>
+<p>Esta encuesta nos ayuda a conocer su estilo y prioridades para ofrecer un servicio a la medida.</p>
+
+
+<form id="surveyForm" class="survey-form">
+<label>Nombre de la pareja: <input type="text" name="names" required></label>
+<label>Fecha estimada del evento: <input type="date" name="date"></label>
+<label>Estilo preferido:
+<select name="style">
+<option>Clásico</option>
+<option>Boho</option>
+<option>Moderno</option>
+<option>Rústico</option>
+<option>Elegante</option>
+</select>
+</label>
+<label>Tamaño aproximado (invitados): <input type="number" name="guests" min="1"></label>
+<label>Prioridad (marca lo que más te interesa):</label>
+<div class="checkbox-row">
+<label><input type="checkbox" name="priority" value="vestido"> Vestido/Traje</label>
+<label><input type="checkbox" name="priority" value="menu"> Menú</label>
+<label><input type="checkbox" name="priority" value="music"> Música</label>
+<label><input type="checkbox" name="priority" value="decor"> Decoración</label>
+</div>
+<label>Comentarios adicionales: <textarea name="notes" rows="4"></textarea></label>
+<div class="form-actions">
+<button class="btn" type="submit">Enviar encuesta</button>
+<button class="btn ghost" type="button" id="clearSurvey">Limpiar</button>
+</div>
+</form>
+
+
+<div id="surveyThanks" class="hidden">
+<h3>¡Gracias! Hemos recibido tu respuesta.</h3>
+<p>Nos pondremos en contacto para ofrecer una propuesta personalizada.</p>
+</div>
+</main>
+<footer class="site-footer small">
+<div class="container footer-grid">
+<div>
+<h4>Amor & Encanto</h4>
+<p>Contacto: info@amor-encanto.mx</p>
+</div>
+</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

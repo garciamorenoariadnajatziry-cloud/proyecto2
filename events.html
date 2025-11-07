@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eventos & Registro — Amor & Encanto</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header small">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img src="assets/logo-placeholder.svg" alt="Logo" class="logo"><div><h1>Amor & Encanto</h1></div></a>
+<nav class="main-nav"><a href="index.html">Inicio</a><a href="boutique.html">Boutique</a><a href="contact.html">Contacto</a></nav>
+</div>
+</header>
+
+
+<main class="container content">
+<h2>Registro de eventos</h2>
+<p>Registra tu evento para solicitar una propuesta o agendar una cita presencial.</p>
+
+
+<form id="eventForm" class="survey-form">
+<label>Nombre de los novios: <input type="text" name="names" required></label>
+<label>Correo de contacto: <input type="email" name="email" required></label>
+<label>Fecha del evento: <input type="date" name="date" required></label>
+<label>Lugar/ciudad: <input type="text" name="city"></label>
+<label>Tipo de servicio deseado:</label>
+<div class="checkbox-row">
+<label><input type="checkbox" name="service" value="organizacion"> Organización integral</label>
+<label><input type="checkbox" name="service" value="boutique"> Boutique (vestido/traje)</label>
+<label><input type="checkbox" name="service" value="dj"> Música / DJ</label>
+<label><input type="checkbox" name="service" value="catering"> Catering</label>
+</div>
+<label>Mensaje adicional: <textarea name="msg" rows="4"></textarea></label>
+<div class="form-actions"><button class="btn" type="submit">Registrar evento</button></div>
+</form>
+</main>
+
+
+<footer class="site-footer small"><div class="container footer-grid"><div><h4>Amor & Encanto</h4></div></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
